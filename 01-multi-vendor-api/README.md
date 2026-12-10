@@ -30,7 +30,7 @@ A lightweight, multi-vendor Node.js terminal app demonstrating how to connect to
 
 ```bash
 cd 01-multi-vendor-api
-npm install
+pnpm install
 ```
 
 ### 2. Configure Environment Variables

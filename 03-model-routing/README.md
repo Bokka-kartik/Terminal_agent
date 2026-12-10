@@ -13,7 +13,7 @@ Model availability and free-tier terms can change, so check the selected model i
 ## Setup
 
 ```bash
-npm install
+pnpm install
 ```
 
 Copy `.env.example` to `.env` and set your OpenRouter API key:
