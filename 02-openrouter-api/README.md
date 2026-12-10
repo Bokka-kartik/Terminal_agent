@@ -32,7 +32,7 @@ In **Project 2 (OpenRouter)**:
 
 ```bash
 cd 02-openrouter-api
-npm install
+pnpm install
 ```
 
 ### 2. Configure Environment Variables
