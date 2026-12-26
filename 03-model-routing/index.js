@@ -96,15 +96,24 @@
 //   process.exitCode = 1;
 // });
 
-import "dotenv/config";
 import { createInterface } from "node:readline/promises";
 import { stdin, stdout } from "node:process";
+import { MODELS } from "./src/models.js";
 import { routePrompt } from "./src/router.js";
 
-const suppliedPrompt = process.argv.slice(2).join(" ").trim();
-
 async function main() {
-  let prompt = suppliedPrompt;
+  const args = process.argv.slice(2);
+  if (args.length === 1 && args[0] === "--list") {
+    for (const model of Object.values(MODELS)) console.log(model);
+    return;
+  }
+  if (args.some(arg => arg.startsWith("-"))) {
+    console.error('Usage: node index.js [--list | "Your prompt"]');
+    process.exitCode = 1;
+    return;
+  }
+
+  let prompt = args.join(" ").trim();
   if (!prompt) {
     console.log("\nHi! I'm your model-routing assistant.");
     console.log("Ask a question, request an explanation, or describe a task.");
@@ -119,16 +128,13 @@ async function main() {
     }
   }
 
-  try {
-    console.log("Prompt:", prompt);
-
-    const answer = await routePrompt(prompt);
-
-    console.log("\nAI Response:\n");
-    console.log(answer);
-  } catch (error) {
-    console.error("\nRequest failed:", error.message);
-  }
+  await import("dotenv/config");
+  const answer = await routePrompt(prompt);
+  console.log("\nAI Response:\n");
+  console.log(answer);
 }
 
-main();
+main().catch(() => {
+  console.error("Request failed. Check your configuration and try again.");
+  process.exitCode = 1;
+});
