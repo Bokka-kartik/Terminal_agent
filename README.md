@@ -20,22 +20,22 @@ Each folder is a self-contained, independent project representing a milestone in
 
 ## Getting Started
 
-Each project folder has its own dependencies and configuration:
+Each project folder has its own dependencies and configuration. Use pnpm 10.34.9 for the commands below. Run each example from the repository root.
 
 ```bash
 # Project 1: Multi-Vendor SDKs
 cd 01-multi-vendor-api
-npm install
+pnpm install
 node index.js
 
 # Project 2: OpenRouter Gateway
 cd 02-openrouter-api
-npm install
+pnpm install
 node index.js
 
 # Project 3: Model selection and routing
-cd ../03-model-routing
-npm install
+cd 03-model-routing
+pnpm install
 node index.js
 ```
 

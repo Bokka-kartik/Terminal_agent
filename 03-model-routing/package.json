@@ -19,5 +19,6 @@
   "dependencies": {
     "dotenv": "^18.0.7",
     "openai": "^7.31.0"
-  }
+  },
+  "packageManager": "pnpm@10.34.9"
 }

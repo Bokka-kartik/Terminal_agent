@@ -12,5 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "openai": "^7.31.0"
-  }
+  },
+  "packageManager": "pnpm@10.34.9"
 }
