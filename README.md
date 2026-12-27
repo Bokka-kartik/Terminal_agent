@@ -18,6 +18,18 @@ Each folder is a self-contained, independent project representing a milestone in
 
 ---
 
+## How milestone 03 handles a prompt
+
+Follow a question through `03-model-routing`. See why `--list` stays local and why even an HTTP 200 response can end in an error.
+
+![Milestone 03 handles model listings and invalid flags locally. A prompt goes to OpenRouter once. The router checks the reply before the CLI prints an answer or reports a failure.](docs/architecture/overview.svg)
+
+[Interactive walkthrough](docs/architecture/walkthrough.html) · [Architecture notes and source](docs/architecture/README.md)
+
+Open `walkthrough.html` locally in a browser. On GitHub, use **Download raw file** first. The simulation works offline without Node.js or an API key.
+
+---
+
 ## Getting Started
 
 Each project folder has its own dependencies and configuration:

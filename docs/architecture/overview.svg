@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 578" width="1000" height="578"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Terminal Agent · Milestone 03</title>
+  <desc id="desc">The CLI can print the local model ID or reject an invalid flag before loading configuration. A nonempty prompt goes to routePrompt, which uses openrouter/free for one OpenRouter request. Response validation determines whether the terminal shows text or exits with an error.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path fill="#545249" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; fill: #545249; text-anchor: middle }
+      .name { font-size: 23px; font-weight: 650; fill: #24241f }
+      .edge { stroke: #545249; stroke-width: 2.2; fill: none; marker-end: url(#arrow) }
+      .node { fill: white; stroke: #726c5c; stroke-width: 1.6 }
+      .icon { stroke: #7e450b; stroke-width: 2.3; fill: none; stroke-linecap: round; stroke-linejoin: round }
+      .optional { stroke-dasharray: 6 5 }
+      .light { fill: white }
+    </style>
+  </defs>
+  <rect width="1000" height="578" fill="#f6f3ec" rx="12"/>
+
+  <g id="input">
+    <text class="name" x="500" y="38">node index.js</text>
+    <path class="edge" d="M500 51v47"/>
+    <text x="562" y="80">arguments</text>
+    <rect x="366" y="100" width="268" height="98" rx="8" fill="#7e450b"/>
+    <text class="name light" x="500" y="142">Terminal CLI</text>
+    <text class="light" x="500" y="172">Read flags or prompt</text>
+  </g>
+  <g id="list">
+    <path class="edge optional" d="M366 149H249"/>
+    <text x="306" y="136">--list</text>
+    <rect class="node" x="24" y="100" width="222" height="98" rx="8"/>
+    <path class="icon" d="M49 128h25m-25 8h25m-25 8h15"/>
+    <text class="name" x="157" y="142">Local list</text>
+    <text x="135" y="172">openrouter/free</text>
+  </g>
+  <g id="usage">
+    <path class="edge optional" d="M634 149H751"/>
+    <text x="694" y="136">bad flag</text>
+    <rect class="node" x="754" y="100" width="222" height="98" rx="8"/>
+    <text class="name" x="865" y="142">Print usage</text>
+    <text x="865" y="172">Exit code 1</text>
+  </g>
+  <g id="route">
+    <path class="edge" d="M500 198v79"/>
+    <text x="589" y="231">nonempty prompt</text>
+    <text x="579" y="256">load config</text>
+    <rect x="366" y="280" width="268" height="98" rx="8" fill="#fbeed1" stroke="#7e450b" stroke-width="2"/>
+    <text class="name" x="500" y="322">routePrompt</text>
+    <text x="500" y="352">Check status + choices</text>
+  </g>
+  <g id="models">
+    <path class="edge" d="M366 329H249"/>
+    <text x="306" y="316">read ID</text>
+    <rect class="node" x="24" y="280" width="222" height="98" rx="8"/>
+    <path class="icon" d="M58 297h14l8 8v20H58z M72 297v8h8 M64 312h10m-10 6h7"/>
+    <text class="name" x="156" y="322">models.js</text>
+    <text x="135" y="352">MODELS.FREE</text>
+    <path class="edge" d="M135 280v-79"/>
+    <text x="193" y="246">local IDs</text>
+  </g>
+  <g id="request">
+    <path class="edge" d="M634 319H751"/>
+    <text x="694" y="306">one POST</text>
+    <path class="edge" d="M754 362H637"/>
+    <text x="694" y="349">JSON</text>
+    <rect class="node" x="754" y="280" width="222" height="98" rx="8"/>
+    <text class="name" x="865" y="322">OpenRouter</text>
+    <text x="865" y="352">Chat completions</text>
+  </g>
+  <g id="answer">
+    <path class="edge" d="M454 378v38q0 12-12 12H249q-12 0-12 12v24"/>
+    <text x="344" y="415">valid text</text>
+    <rect class="node" x="87" y="467" width="300" height="88" rx="8"/>
+    <path class="icon" d="M128 489h28v23h-28z M134 495l5 5-5 5m9 0h7"/>
+    <text class="name" x="255" y="507">Print answer</text>
+    <text x="237" y="535">First message content</text>
+  </g>
+  <g id="failure">
+    <path class="edge optional" d="M546 378v38q0 12 12 12h193q12 0 12 12v24"/>
+    <text x="656" y="415">error or empty text</text>
+    <rect class="node" x="613" y="467" width="300" height="88" rx="8"/>
+    <text class="name" x="763" y="507">Report failure</text>
+    <text x="763" y="535">Generic error · exit code 1</text>
+  </g>
+</svg>
