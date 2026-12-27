@@ -4,6 +4,9 @@ A structured, progressive roadmap for building AI terminal agents and CLI tools 
 
 Each folder is a self-contained, independent project representing a milestone in the learning path.
 
+**[Open interactive walkthrough](docs/architecture/walkthrough.html)** · Compare the local model list with a routed prompt and a rejected reply.
+On GitHub, select **Download raw file** (the down arrow), open the saved HTML in your browser and press **Play**. From a checkout, open `docs/architecture/walkthrough.html` directly. It runs offline.
+
 ---
 
 ## Projects Directory
@@ -22,11 +25,13 @@ Each folder is a self-contained, independent project representing a milestone in
 
 Follow a question through `03-model-routing`. See why `--list` stays local and why even an HTTP 200 response can end in an error.
 
-![Milestone 03 handles model listings and invalid flags locally. A prompt goes to OpenRouter once. The router checks the reply before the CLI prints an answer or reports a failure.](docs/architecture/overview.svg)
+[Architecture notes and sources](docs/architecture/README.md)
 
-[Interactive walkthrough](docs/architecture/walkthrough.html) · [Architecture notes and source](docs/architecture/README.md)
+<details>
+<summary>Static architecture diagram</summary>
 
-Open `walkthrough.html` locally in a browser. On GitHub, use **Download raw file** first. The simulation works offline without Node.js or an API key.
+<img src="docs/architecture/overview.svg" width="580" alt="Milestone 03 handles model listings and invalid flags locally. A prompt goes to OpenRouter once. The router checks the reply before the CLI prints an answer or reports a failure.">
+</details>
 
 ---
 

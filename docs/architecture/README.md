@@ -2,7 +2,9 @@
 
 [Walkthrough](walkthrough.html) · [System diagram](overview.svg) · Source snapshot [0a4e1d89](https://github.com/Bokka-kartik/Terminal_agent/commit/0a4e1d8918569da4884b1b07c591fab67a698269)
 
-Open `walkthrough.html` locally from a clone or use **Download raw file** on GitHub. The simulation uses fixed examples. It reads no configuration and sends no requests. Choose a path and select any step, use **Next** or toggle **Play** and **Pause**. **Reset** returns to the start of that path. Tab reaches the controls and arrow keys change paths.
+Select a component to inspect its role and source. **Play** follows each transfer and **Pause** holds its position. With reduced motion enabled, follow the highlighted arrow and the sender and recipient named beneath it.
+
+Open `walkthrough.html` locally from a clone or use **Download raw file** on GitHub. The simulation uses fixed examples. It reads no configuration and sends no requests. Choose a path and select any step, use **Step** or toggle **Play** and **Pause**. **Reset** returns to the start of that path. Tab reaches the controls and arrow keys change paths.
 
 ## Which program runs?
 
